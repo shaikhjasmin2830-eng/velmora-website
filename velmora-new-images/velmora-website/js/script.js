@@ -5,6 +5,11 @@ const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s)
 $$("[data-room]").forEach(b => b.addEventListener("click", () => {
   document.documentElement.dataset.room = b.dataset.room;
   $$(".swatches button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  const { title, cost, shot } = b.dataset, img = $("#heroImg"), add = $("#heroAdd");
+  img.src = `assets/photos/${shot}.jpg`;
+  img.alt = $("#heroName").textContent = add.dataset.name = title;
+  add.dataset.price = cost;
+  add.textContent = `Add to bag, ${rupees(Number(cost))}`;
 }));
 
 // Product filters

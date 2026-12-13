@@ -101,3 +101,5 @@ aside.open{transform:none}
 
 .story img{aspect-ratio:4/5;object-fit:cover}
 .panels span{box-shadow:0 6px 18px rgba(0,0,0,.35)}
+
+.stage img{display:block;margin:auto;width:min(82%,56vh);height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 6px 6px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}

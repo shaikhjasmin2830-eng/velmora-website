@@ -17,27 +17,18 @@
 <section class="hero">
   <div class="word" aria-hidden="true">Velmora</div>
   <div class="stage">
-    <svg viewBox="0 0 400 420" role="img" aria-label="The Aurelia handbag">
-      <defs><linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".3"/><stop offset=".35" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient>
-      <linearGradient id="au" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe7a8"/><stop offset=".5" stop-color="#d9a441"/><stop offset="1" stop-color="#8a6420"/></linearGradient></defs>
-      <ellipse cx="200" cy="392" rx="170" ry="18" fill="#000" opacity=".3"/>
-      <path d="M128 165C128 15 272 15 272 165" fill="none" stroke="url(#au)" stroke-width="16"/>
-      <path class="leather" d="M75 150h250l40 238H35z"/><path fill="url(#sh)" d="M75 150h250l40 238H35z"/>
-      <path class="flap" d="M75 150h250l8 50q-133 110-266 0z"/>
-      <path d="M50 370h300M88 165h224" stroke="#ffe7a8" stroke-width="2" stroke-dasharray="8 7"/>
-      <circle cx="200" cy="255" r="28" fill="url(#au)"/><path d="M187 244l13 25 13-25" fill="none" stroke="#3b1a10" stroke-width="5"/>
-    </svg>
+    <img id="heroImg" src="assets/photos/tote.jpg" alt="Aurelia tote" width="800" height="1000">
   </div>
   <div class="intro">
-    <h1>The Aurelia tote</h1>
-    <p>Choose a colour and the whole room changes with it.</p>
-    <div class="swatches" role="group" aria-label="Bag colour">
-      <button data-room="emerald" aria-pressed="true">Emerald</button>
-      <button data-room="rosso" aria-pressed="false">Rosso</button>
-      <button data-room="notte" aria-pressed="false">Notte</button>
-      <button data-room="rosa" aria-pressed="false">Rosa</button>
+    <h1 id="heroName">Aurelia tote</h1>
+    <p>Choose a piece and the whole room changes colour with it.</p>
+    <div class="swatches" role="group" aria-label="Featured piece">
+      <button data-room="emerald" aria-pressed="true" data-title="Aurelia tote" data-cost="48500" data-shot="tote">Tote</button>
+      <button data-room="rosso" aria-pressed="false" data-title="Verde chain bag" data-cost="56000" data-shot="shoulder">Chain bag</button>
+      <button data-room="notte" aria-pressed="false" data-title="Sole evening clutch" data-cost="32000" data-shot="clutch">Clutch</button>
+      <button data-room="rosa" aria-pressed="false" data-title="Golden Oud perfume" data-cost="9800" data-shot="perfume">Perfume</button>
     </div>
-    <button class="solid" data-name="Aurelia tote" data-price="48500" data-img="tote">Add to bag, ₹48,500</button>
+    <button class="solid" id="heroAdd" data-name="Aurelia tote" data-price="48500" data-img="tote">Add to bag, ₹48,500</button>
   </div>
 </section>
 

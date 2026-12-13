@@ -5,6 +5,11 @@ const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s)
 $$("[data-room]").forEach(b => b.addEventListener("click", () => {
   document.documentElement.dataset.room = b.dataset.room;
   $$(".swatches button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  const { title, cost, shot } = b.dataset, img = $("#heroImg"), add = $("#heroAdd");
+  img.src = `assets/photos/${shot}.jpg`;
+  img.alt = $("#heroName").textContent = add.dataset.name = title;
+  add.dataset.price = cost;
+  add.textContent = `Add to bag, ${rupees(Number(cost))}`;
 }));
 
 // Product filters
@@ -29,14 +34,14 @@ function draw() {
   $("#total").textContent = rupees(bag.reduce((sum, i) => sum + i.price, 0));
   $("#lines").replaceChildren(...bag.map((item, index) => {
     const li = document.createElement("li");
-    li.innerHTML = `<img src="assets/img/${item.img}.svg" alt=""><div>${item.name}<br>${rupees(item.price)}</div><button>Remove</button>`;
+    li.innerHTML = `<img src="${item.src}" alt=""><div>${item.name}<br>${rupees(item.price)}</div><button>Remove</button>`;
     li.querySelector("button").onclick = () => { bag.splice(index, 1); draw(); };
     return li;
   }));
   if (!bag.length) $("#lines").innerHTML = "<li>Your bag is empty. Add something you like.</li>";
 }
 $$("[data-price]").forEach(b => b.addEventListener("click", () => {
-  bag.push({ name: b.dataset.name, price: Number(b.dataset.price), img: b.dataset.img });
+  bag.push({ name: b.dataset.name, price: Number(b.dataset.price), src: document.querySelector(`.card button[data-name="${b.dataset.name}"]`).parentElement.querySelector("img").src });
   draw(); toggle(true);
 }));
 $("#bagBtn").onclick = () => toggle(true);
