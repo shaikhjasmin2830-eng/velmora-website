@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Velmora | Objects of colour</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <nav><a href="#shop">Shop</a><a href="#rooms">Collections</a><a href="#story">Our story</a></nav>
+  <a class="logo" href="#top">VELMORA</a>
+  <button id="bagBtn">Bag (<span id="count">0</span>)</button>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="word" aria-hidden="true">Velmora</div>
+  <div class="stage">
+    <img id="heroImg" src="assets/photos/tote.jpg" alt="Aurelia tote" width="800" height="1000">
+  </div>
+  <div class="intro">
+    <h1 id="heroName">Aurelia tote</h1>
+    <p>Choose a piece and the whole room changes colour with it.</p>
+    <div class="swatches" role="group" aria-label="Featured piece">
+      <button data-room="emerald" aria-pressed="true" data-title="Aurelia tote" data-cost="48500" data-shot="tote">Tote</button>
+      <button data-room="rosso" aria-pressed="false" data-title="Verde chain bag" data-cost="56000" data-shot="shoulder">Chain bag</button>
+      <button data-room="notte" aria-pressed="false" data-title="Sole evening clutch" data-cost="32000" data-shot="clutch">Clutch</button>
+      <button data-room="rosa" aria-pressed="false" data-title="Golden Oud perfume" data-cost="9800" data-shot="perfume">Perfume</button>
+    </div>
+    <button class="solid" id="heroAdd" data-name="Aurelia tote" data-price="48500" data-img="tote">Add to bag, ₹48,500</button>
+  </div>
+</section>
+
+<section id="rooms" class="rooms">
+  <h2>Three rooms, three moods</h2>
+  <div class="panels">
+    <a href="#shop" data-go="bags" style="--i:url('../assets/photos/shoulder.jpg')"><span>Bags</span></a>
+    <a href="#shop" data-go="shoes" style="--i:url('../assets/photos/heel.jpg'),url(../assets/img/heel.svg)"><span>Shoes</span></a>
+    <a href="#shop" data-go="accessories" style="--i:url('../assets/photos/scarf.jpg'),url(../assets/img/scarf.svg)"><span>Accessories</span></a>
+  </div>
+</section>
+
+<section id="shop">
+  <h2>The collection</h2>
+  <div class="filters" role="group" aria-label="Filter products">
+    <button data-filter="all" aria-pressed="true">Everything</button>
+    <button data-filter="bags" aria-pressed="false">Bags</button>
+    <button data-filter="shoes" aria-pressed="false">Shoes</button>
+    <button data-filter="accessories" aria-pressed="false">Accessories</button>
+  </div>
+  <div class="grid">
+      <article class="card" data-cat="bags">
+        <img src="assets/photos/tote.jpg" onerror="this.onerror=null;this.src='assets/img/tote.svg'" alt="Aurelia tote" width="400" height="500">
+        <h3>Aurelia tote</h3><p>₹48,500</p>
+        <button data-name="Aurelia tote" data-price="48500" data-img="tote">Add to bag</button>
+      </article>
+      <article class="card" data-cat="bags">
+        <img src="assets/photos/shoulder.jpg" onerror="this.onerror=null;this.src='assets/img/shoulder.svg'" alt="Verde chain bag" width="400" height="500">
+        <h3>Verde chain bag</h3><p>₹56,000</p>
+        <button data-name="Verde chain bag" data-price="56000" data-img="shoulder">Add to bag</button>
+      </article>
+      <article class="card" data-cat="bags">
+        <img src="assets/photos/clutch.jpg" onerror="this.onerror=null;this.src='assets/img/clutch.svg'" alt="Sole evening clutch" width="400" height="500">
+        <h3>Sole evening clutch</h3><p>₹32,000</p>
+        <button data-name="Sole evening clutch" data-price="32000" data-img="clutch">Add to bag</button>
+      </article>
+      <article class="card" data-cat="shoes">
+        <img src="https://images.unsplash.com/photo-1533867617858-e7b97e060509?fm=jpg&q=75&w=800&h=1000&fit=crop&auto=format" onerror="this.onerror=null;this.src='assets/img/loafer.svg'" alt="Borgo loafers" width="400" height="500">
+        <h3>Borgo loafers</h3><p>₹27,500</p>
+        <button data-name="Borgo loafers" data-price="27500" data-img="loafer">Add to bag</button>
+      </article>
+      <article class="card" data-cat="shoes">
+        <img src="assets/photos/heel.jpg" onerror="this.onerror=null;this.src='assets/img/heel.svg'" alt="Rosa pumps" width="400" height="500">
+        <h3>Rosa pumps</h3><p>₹31,000</p>
+        <button data-name="Rosa pumps" data-price="31000" data-img="heel">Add to bag</button>
+      </article>
+      <article class="card" data-cat="accessories">
+        <img src="assets/photos/shades.jpg" onerror="this.onerror=null;this.src='assets/img/shades.svg'" alt="Notte aviators" width="400" height="500">
+        <h3>Notte aviators</h3><p>₹18,500</p>
+        <button data-name="Notte aviators" data-price="18500" data-img="shades">Add to bag</button>
+      </article>
+      <article class="card" data-cat="accessories">
+        <img src="assets/photos/scarf.jpg" onerror="this.onerror=null;this.src='assets/img/scarf.svg'" alt="Giardino scarf" width="400" height="500">
+        <h3>Giardino scarf</h3><p>₹12,500</p>
+        <button data-name="Giardino scarf" data-price="12500" data-img="scarf">Add to bag</button>
+      </article>
+      <article class="card" data-cat="accessories">
+        <img src="assets/photos/perfume.jpg" onerror="this.onerror=null;this.src='assets/img/perfume.svg'" alt="Golden Oud perfume" width="400" height="500">
+        <h3>Golden Oud perfume</h3><p>₹9,800</p>
+        <button data-name="Golden Oud perfume" data-price="9800" data-img="perfume">Add to bag</button>
+      </article>
+  </div>
+</section>
+
+<section id="story" class="story">
+  <img src="assets/photos/perfume.jpg" onerror="this.onerror=null;this.src='assets/img/perfume.svg'" alt="Golden Oud perfume bottle">
+  <div>
+    <h2>Colour is the material</h2>
+    <p>Velmora is an imagined fashion house built on one idea: an everyday object should feel like a small celebration. Deep jewel shades, warm gold details and simple shapes that are easy to carry.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="logo">VELMORA</div>
+  <p>Demo website for a fictional brand. Products and prices are samples, and no orders or payments are taken. Some product photos are from Unsplash.</p>
+</footer>
+
+<aside id="drawer" aria-label="Your bag" inert>
+  <div class="head"><h2>Your bag</h2><button id="close">Close</button></div>
+  <ul id="lines"></ul>
+  <p class="total">Total <strong id="total">₹0</strong></p>
+  <p class="note">This is a demo, so there is no checkout.</p>
+</aside>
+<div id="shade"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
